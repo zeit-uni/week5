@@ -1,0 +1,10 @@
+name: ai_in_se_chapter_05
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - flask
+  - pip
+  - pip:
+      - flask-cors
